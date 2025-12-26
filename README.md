@@ -16,11 +16,26 @@ Built using Flask (Python), C++ core engine, and modern web technologies.
 - pip
 - g++ compiler
 
-## How to Run
-1. pip install flask yfinance
-2. g++ cpp_engine/sma_engine.cpp -o cpp_engine/sma_engine
-3. python backend/app.py
-4. Open http://127.0.0.1:5000
-
-## Academic Use
-Mini Project / Major Project / Portfolio
+##Project Structure
+**Stock-Predictor-SMA/
+│
+├── backend/
+│   ├── app.py
+│   ├── requirements.txt
+│
+├── cpp_engine/
+│   ├── sma_engine.cpp
+│   ├── json.hpp
+│
+├── frontend/
+│   ├── templates/
+│   │   └── index.html
+│   └── static/
+│       ├── css/
+│       │   └── style.css
+│       └── js/
+│           └── app.js
+│
+├── README.md
+└── .gitignore
+**
